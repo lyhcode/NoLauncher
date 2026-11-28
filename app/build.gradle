@@ -8,10 +8,11 @@ android {
     compileSdk 34
 
     defaultConfig {
+        applicationId 'com.saranomy.nolauncher.wave'
         minSdk 21
         targetSdk 34
-        versionCode 11
-        versionName "2.0"
+        versionCode 12
+        versionName "2.1-wave"
         proguardFiles += 'proguard-rules.pro'
         multiDexEnabled false
     }
@@ -20,6 +21,7 @@ android {
         release {
             minifyEnabled true
             shrinkResources true
+            signingConfig signingConfigs.debug
         }
     }
 
@@ -28,13 +30,14 @@ android {
         buildConfig true
     }
 
-    packagingOptions {
+    packaging {
         resources {
-            excludes
-                << 'META-INF/*'
-                << 'DebugProbesKt.bin'
-                << 'kotlin/**'
-                << 'kotlin-tooling-metadata.json'
+            excludes += [
+                'META-INF/*',
+                'DebugProbesKt.bin',
+                'kotlin/**',
+                'kotlin-tooling-metadata.json'
+            ]
         }
     }
 
@@ -56,7 +59,8 @@ dependencies {
     implementation 'androidx.core:core-ktx:1.13.1'
     implementation 'androidx.lifecycle:lifecycle-runtime-ktx:2.8.2'
     implementation 'androidx.activity:activity-compose:1.9.0'
-    implementation "androidx.compose.ui:ui:1.6.8"
-    implementation "androidx.compose.ui:ui-tooling:1.6.8"
+    implementation 'androidx.compose.ui:ui:1.6.8'
+    implementation 'androidx.compose.foundation:foundation:1.6.8'
     implementation 'androidx.compose.material3:material3:1.2.1'
+    implementation 'androidx.compose.material:material-icons-extended:1.6.8'
 }

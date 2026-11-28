@@ -9,6 +9,6 @@ import com.saranomy.nolauncher.NoLauncher.Companion.self
 class AppChangeReceiver : BroadcastReceiver() {
     @SuppressLint("UnsafeProtectedBroadcastReceiver")
     override fun onReceive(context: Context?, intent: Intent?) {
-        self?.load()
+        self?.load(forceRefresh = true)
     }
 }
