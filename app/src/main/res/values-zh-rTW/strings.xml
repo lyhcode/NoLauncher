@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">NoLauncher</string>
+    <string name="app_name">monoLauncher</string>
     <string name="search_by_name">搜尋應用程式…</string>
     <string name="settings">設定</string>
     <string name="refresh">重新整理</string>

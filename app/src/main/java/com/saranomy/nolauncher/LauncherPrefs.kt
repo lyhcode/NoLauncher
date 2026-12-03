@@ -5,7 +5,7 @@ import android.content.SharedPreferences
 
 class LauncherPrefs(context: Context) {
     private val prefs: SharedPreferences =
-        context.getSharedPreferences("nolauncher_wave_prefs", Context.MODE_PRIVATE)
+        context.getSharedPreferences("monolauncher_prefs", Context.MODE_PRIVATE)
 
     companion object {
         private const val KEY_INITIALIZED = "initialized_v1"
@@ -18,35 +18,32 @@ class LauncherPrefs(context: Context) {
         private const val KEY_ORDER = "custom_order"
 
         val DEFAULT_PRIORITY_ORDER = listOf(
-            "tw.com.books.android.ebook",
+            "com.moan.momoeinkreader",
+            "com.readmoo.mooreader.v2",
             "com.kobobooks.android",
+            "tw.com.books.android.ebook",
             "com.hyread.reader.v3",
             "com.nuazure.bookbuffet",
-            "com.readmoo.mooreader.v2",
+            "org.koreader.launcher",
             "com.flyersoft.moonreaderp",
             "com.flyersoft.moonreader",
             "com.bilingify.readest",
             "com.anxcye.anx_reader",
-            "ntx.reader3",
-            "ntx.note2",
             "info.plateaukao.einkbro",
-            "com.ntx.files",
             "com.android.documentsui",
-            "com.synology.DSfile",
-            "com.android.vending",
+            "com.aurora.store",
+            "com.moan.setting",
             "com.android.settings"
         )
 
         val DEFAULT_HIDDEN_PACKAGES = setOf(
+            "com.lyhcode.monolauncher",
             "com.saranomy.nolauncher.wave",
             "com.saranomy.nolauncher",
-            "ntx.home",
-            "app.lawnchair",
-            "app.lawnchair.lawnicons.play",
-            "org.chromium.webview_shell",
-            "com.netronix.fw_upgrade_ota",
-            "ntx.PowerEnhance",
-            "io.github.sds100.keymapper.inputmethod.latin"
+            "com.mas.bootloading",
+            "com.moan.floatball",
+            "com.topjohnwu.magisk",
+            "org.chromium.webview_shell"
         )
     }
 

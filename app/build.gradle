@@ -8,11 +8,11 @@ android {
     compileSdk 34
 
     defaultConfig {
-        applicationId 'com.saranomy.nolauncher.wave'
+        applicationId 'com.lyhcode.monolauncher'
         minSdk 21
         targetSdk 34
         versionCode 12
-        versionName "2.1-wave"
+        versionName "0.1-monobook"
         proguardFiles += 'proguard-rules.pro'
         multiDexEnabled false
     }
